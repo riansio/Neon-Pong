@@ -1,4 +1,4 @@
-# PingPong-Fri19
+# pingnpong
 
 Repository berisi prototype permainan pingpong. Ini adalah permainan multiplayer.
 
